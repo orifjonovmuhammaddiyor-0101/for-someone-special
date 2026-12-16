@@ -50,4 +50,4 @@ function createHeart() {
     }, 10000);
 }
 
-setInterval(createHeart, 400); 
++setInterval(createHeart, 400); 
