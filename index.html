@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="stile.css">
+</head>
+<body>
+
+    <div class="hearts" id="hearts"></div>
+
+    <!-- 1-SAHIFA -->
+    <section class="page active" id="page1">
+        <div class="card">
+            <div class="big-heart">❤️</div>
+            <h1>Siz uchun kichik bir surpriz...</h1>
+            <p>Bu sahifani ochishga tayyormisiz?</p>
+            <button onclick="nextPage()">BUNI BOSING ❤️</button>
+        </div>
+    </section>
+
+    <!-- 2-SAHIFA -->
+    <section class="page" id="page2">
+        <div class="card">
+            <div class="big-heart">💌</div>
+            <h1>Bu saytni siz uchun uxlamasdan yasadim! &lt;3</h1>
+
+            <p>
+                Bu yerga siz uchun shu saytni
+                yasagan odamning ismini yozing:
+            </p>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Ismni kiriting..."
+                autocomplete="off"
+            >
+
+            <button onclick="checkName()">Tekshirish ❤️</button>
+
+            <p id="error"></p>
+        </div>
+    </section>
+
+    <!-- 3-SAHIFA -->
+    <section class="page" id="page3">
+        <div class="card">
+            <div class="big-heart">❤️‍🔥</div>
+            <h1>Muhammaddiyor!</h1>
+
+            <p class="final-text">
+                salom! Men sizga anchadan beri, bir gapni aytmoqchi edim! MEN SIZNI
+          YAXSHI KORAMAN! <3 ozingizga aytishga jur'atim yetmadi agar bir imkon
+          bersanhiz sizni baxtli qilardim!!!
+            </p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
