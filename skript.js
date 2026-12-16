@@ -16,20 +16,28 @@ function checkName() {
 }
 
 // Enter tugmasi bilan ham tekshirish
-document.getElementById("name").addEventListener("keydown", function(e) {
-    if (e.key === "Enter") {
-        checkName();
-    }
-});
+const nameInput = document.getElementById("name");
+
+if (nameInput) {
+    nameInput.addEventListener("keydown", function(e) {
+        if (e.key === "Enter") {
+            checkName();
+        }
+    });
+}
 
 // Uchib yuradigan yuraklar
 const hearts = document.getElementById("hearts");
 
 function createHeart() {
+    if (!hearts) {
+        return;
+    }
+
     const heart = document.createElement("span");
 
     heart.className = "floating-heart";
-    heart.textContent = "❤";
+    heart.textContent = "❤️";
 
     heart.style.left = Math.random() * 100 + "%";
     heart.style.fontSize = (15 + Math.random() * 25) + "px";
